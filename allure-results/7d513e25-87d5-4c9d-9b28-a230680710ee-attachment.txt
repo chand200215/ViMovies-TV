@@ -1,0 +1,1 @@
+Validate UI after launching ViMTV website as a guest user
